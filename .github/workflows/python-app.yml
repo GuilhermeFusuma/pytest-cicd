@@ -20,6 +20,4 @@ jobs:
         pip install pytest
     - name: Teste com Pytest
       run: |
-        pwd
-        ls
-        pytest
+        python -m pytest
